@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Lifestyle Étudiant | Conseils Déco, Budget & Organisation | Boutique Bruxelles</title>
+    <meta name="description" content="Découvrez nos articles lifestyle pour étudiants : conseils déco petit budget, astuces organisation, tendances mode et bien-être. Inspiration quotidienne depuis Bruxelles.">
+    <meta name="keywords" content="blog étudiant, conseils lifestyle, déco petit budget, organisation études, tendances étudiantes, bien-être étudiant, Bruxelles">
+    <link rel="canonical" href="https://votre-domaine.com/blog.html">
+    
+    <meta property="og:title" content="Blog Lifestyle Étudiant | Conseils & Inspiration">
+    <meta property="og:description" content="Articles lifestyle pour étudiants : déco, budget, organisation et bien-être. Conseils pratiques depuis Bruxelles.">
+    <meta property="og:type" content="blog">
+    <meta property="og:url" content="https://votre-domaine.com/blog.html">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "Blog Lifestyle Étudiant",
+        "description": "Blog dédié au lifestyle étudiant avec des conseils pratiques pour la décoration, l'organisation et le bien-être à petit budget.",
+        "url": "https://votre-domaine.com/blog.html",
+        "author": {
+            "@type": "Organization",
+            "name": "Boutique Étudiante Bruxelles"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Boutique",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://votre-domaine.com/logo.png"
+            }
+        }
+    }
+    </script>
+</head>
+<body>
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="logo">Boutique</a>
+                    <nav class="nav-desktop">
+                        <a href="index.html" class="nav-link">Accueil</a>
+                        <a href="shop.html" class="nav-link">Boutique</a>
+                        <a href="blog.html" class="nav-link active">Blog</a>
+                        <a href="about.html" class="nav-link">À propos</a>
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </nav>
+                </div>
+                
+                <div class="header-right">
+                    <div class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="text" placeholder="Rechercher..." id="searchInput">
+                    </div>
+                    <button class="icon-btn" id="wishlistBtn">
+                        <i data-lucide="heart"></i>
+                    </button>
+                    <button class="icon-btn" id="userBtn">
+                        <i data-lucide="user"></i>
+                    </button>
+                    <button class="icon-btn cart-btn" id="cartBtn">
+                        <i data-lucide="shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="icon-btn mobile-menu" id="mobileMenuBtn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main role="main">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Blog Lifestyle Étudiant</h1>
+                <p class="page-subtitle">Conseils, astuces et inspiration pour un quotidien étudiant stylé et organisé à petit budget</p>
+            </div>
+        </section>
+
+        <!-- Blog Categories -->
+        <section class="blog-categories" style="padding: 2rem 0; background: var(--bg-secondary);">
+            <div class="container">
+                <div class="categories-nav" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <button class="category-btn active" data-category="all" style="padding: 0.75rem 1.5rem; border: 2px solid var(--primary-color); background: var(--primary-color); color: white; border-radius: 2rem; font-weight: 600; cursor: pointer;">
+                        Tous les articles
+                    </button>
+                    <button class="category-btn" data-category="deco" style="padding: 0.75rem 1.5rem; border: 2px solid var(--primary-color); background: transparent; color: var(--primary-color); border-radius: 2rem; font-weight: 600; cursor: pointer;">
+                        Déco & Aménagement
+                    </button>
+                    <button class="category-btn" data-category="budget" style="padding: 0.75rem 1.5rem; border: 2px solid var(--primary-color); background: transparent; color: var(--primary-color); border-radius: 2rem; font-weight: 600; cursor: pointer;">
+                        Budget & Économies
+                    </button>
+                    <button class="category-btn" data-category="organisation" style="padding: 0.75rem 1.5rem; border: 2px solid var(--primary-color); background: transparent; color: var(--primary-color); border-radius: 2rem; font-weight: 600; cursor: pointer;">
+                        Organisation
+                    </button>
+                    <button class="category-btn" data-category="lifestyle" style="padding: 0.75rem 1.5rem; border: 2px solid var(--primary-color); background: transparent; color: var(--primary-color); border-radius: 2rem; font-weight: 600; cursor: pointer;">
+                        Bien-être
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Article -->
+        <section class="featured-article" style="padding: 3rem 0; background: var(--bg-primary);">
+            <div class="container">
+                <div class="featured-content" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; max-width: 1000px; margin: 0 auto;">
+                    <div class="featured-image">
+                        <img src="images/blog-featured.webp" alt="Décorer sa chambre étudiante avec un petit budget" style="width: 100%; height: 300px; object-fit: cover; border-radius: 0.75rem;">
+                    </div>
+                    <div class="featured-text">
+                        <span class="article-category" style="color: var(--primary-color); font-weight: 600; font-size: 0.875rem;">DÉCO & AMÉNAGEMENT</span>
+                        <h2 style="font-size: 1.75rem; font-weight: 900; margin: 0.5rem 0 1rem; line-height: 1.2;">
+                            <a href="blog-deco-chambre-etudiant.html" style="color: var(--text-primary); text-decoration: none;">
+                                10 Astuces pour Décorer sa Chambre Étudiante avec Moins de 50€
+                            </a>
+                        </h2>
+                        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.5rem;">
+                            Découvrez comment transformer votre chambre ou studio étudiant en cocon cosy et inspirant sans exploser votre budget. 
+                            Nos conseils pratiques et sélection d'objets déco abordables.
+                        </p>
+                        <div class="article-meta" style="display: flex; align-items: center; gap: 1rem; font-size: 0.875rem; color: var(--text-light);">
+                            <span>15 janvier 2024</span>
+                            <span>•</span>
+                            <span>5 min de lecture</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Articles Grid -->
+        <section class="blog-articles" style="padding: 4rem 0; background: var(--bg-secondary);">
+            <div class="container">
+                <div class="articles-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                    
+                    <!-- Article 1 -->
+                    <article class="blog-card" data-category="budget" style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.3s ease;">
+                        <div class="article-image">
+                            <img src="images/blog-budget.webp" alt="Budget étudiant lifestyle" style="width: 100%; height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="article-content" style="padding: 1.5rem;">
+                            <span class="article-category" style="color: var(--primary-color); font-weight: 600; font-size: 0.875rem;">BUDGET & ÉCONOMIES</span>
+                            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0 1rem; line-height: 1.3;">
+                                <a href="blog-budget-lifestyle-etudiant.html" style="color: var(--text-primary); text-decoration: none;">
+                                    Comment Gérer son Budget Lifestyle Étudiant : Guide Complet 2024
+                                </a>
+                            </h3>
+                            <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                                Apprenez à optimiser votre budget lifestyle avec nos astuces d'experts. Économies, bons plans et investissements malins pour étudiants.
+                            </p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; color: var(--text-light);">
+                                <span>12 janvier 2024</span>
+                                <span>7 min</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="blog-card" data-category="organisation" style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.3s ease;">
+                        <div class="article-image">
+                            <img src="images/blog-organisation.webp" alt="Organisation études efficace" style="width: 100%; height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="article-content" style="padding: 1.5rem;">
+                            <span class="article-category" style="color: var(--primary-color); font-weight: 600; font-size: 0.875rem;">ORGANISATION</span>
+                            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0 1rem; line-height: 1.3;">
+                                <a href="blog-organisation-etudes.html" style="color: var(--text-primary); text-decoration: none;">
+                                    Les Meilleurs Outils d'Organisation pour Réussir ses Études
+                                </a>
+                            </h3>
+                            <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                                Découvrez notre sélection d'outils et méthodes d'organisation qui ont fait leurs preuves auprès des étudiants les plus performants.
+                            </p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; color: var(--text-light);">
+                                <span>10 janvier 2024</span>
+                                <span>6 min</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="blog-card" data-category="lifestyle" style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.3s ease;">
+                        <div class="article-image">
+                            <img src="images/blog-wellbeing.webp" alt="Bien-être étudiant quotidien" style="width: 100%; height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="article-content" style="padding: 1.5rem;">
+                            <span class="article-category" style="color: var(--primary-color); font-weight: 600; font-size: 0.875rem;">BIEN-ÊTRE</span>
+                            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0 1rem; line-height: 1.3;">
+                                <a href="blog-routine-bien-etre-etudiant.html" style="color: var(--text-primary); text-decoration: none;">
+                                    5 Rituels Bien-être à Adopter pour un Quotidien Étudiant Équilibré
+                                </a>
+                            </h3>
+                            <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                                Intégrez facilement ces habitudes bien-être dans votre routine étudiante pour réduire le stress et améliorer votre productivité.
+                            </p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; color: var(--text-light);">
+                                <span>8 janvier 2024</span>
+                                <span>5 min</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article class="blog-card" data-category="deco" style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.3s ease;">
+                        <div class="article-image">
+                            <img src="images/blog-plantes.webp" alt="Plantes pour chambre étudiante" style="width: 100%; height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="article-content" style="padding: 1.5rem;">
+                            <span class="article-category" style="color: var(--primary-color); font-weight: 600; font-size: 0.875rem;">DÉCO & AMÉNAGEMENT</span>
+                            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0 1rem; line-height: 1.3;">
+                                <a href="blog-plantes-chambre-etudiant.html" style="color: var(--text-primary); text-decoration: none;">
+                                    Top 7 des Plantes Parfaites pour une Chambre Étudiante
+                                </a>
+                            </h3>
+                            <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                                Purifiez l'air et égayez votre espace avec ces plantes faciles d'entretien, parfaites pour les étudiants débutants en jardinage.
+                            </p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; color: var(--text-light);">
+                                <span>5 janvier 2024</span>
+                                <span>4 min</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 5 -->
+                    <article class="blog-card" data-category="budget" style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.3s ease;">
+                        <div class="article-image">
+                            <img src="images/blog-seconde-main.webp" alt="Shopping seconde main étudiant" style="width: 100%; height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="article-content" style="padding: 1.5rem;">
+                            <span class="article-category" style="color: var(--primary-color); font-weight: 600; font-size: 0.875rem;">BUDGET & ÉCONOMIES</span>
+                            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0 1rem; line-height: 1.3;">
+                                <a href="blog-shopping-seconde-main.html" style="color: var(--text-primary); text-decoration: none;">
+                                    Shopping Seconde Main : Guide du Débutant pour Étudiants
+                                </a>
+                            </h3>
+                            <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                                Découvrez l'art du shopping seconde main : où chercher, comment négocier et quoi éviter pour des achats malins et durables.
+                            </p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; color: var(--text-light);">
+                                <span>3 janvier 2024</span>
+                                <span>6 min</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article class="blog-card" data-category="organisation" style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.3s ease;">
+                        <div class="article-image">
+                            <img src="images/blog-planning.webp" alt="Planning étudiant efficace" style="width: 100%; height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="article-content" style="padding: 1.5rem;">
+                            <span class="article-category" style="color: var(--primary-color); font-weight: 600; font-size: 0.875rem;">ORGANISATION</span>
+                            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0 1rem; line-height: 1.3;">
+                                <a href="blog-planning-etudiant.html" style="color: var(--text-primary); text-decoration: none;">
+                                    Créer le Planning Étudiant Parfait : Méthodes et Outils
+                                </a>
+                            </h3>
+                            <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                                Maîtrisez l'art de la planification avec nos techniques éprouvées pour équilibrer études, travail et vie sociale efficacement.
+                            </p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; color: var(--text-light);">
+                                <span>1 janvier 2024</span>
+                                <span>8 min</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="load-more" style="text-align: center; margin-top: 3rem;">
+                    <button class="btn btn-outline" style="padding: 1rem 2rem;">
+                        Charger plus d'articles
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="blog-newsletter" style="padding: 4rem 0; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white;">
+            <div class="container">
+                <div class="newsletter-content" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                    <h2 style="font-size: 2rem; font-weight: 900; margin-bottom: 1rem;">Restez Inspiré(e)</h2>
+                    <p style="font-size: 1.125rem; margin-bottom: 2rem; opacity: 0.9;">
+                        Recevez nos derniers articles lifestyle, conseils exclusifs et bons plans directement dans votre boîte mail. 
+                        <strong>+ 10% de réduction sur votre première commande !</strong>
+                    </p>
+                    <form class="newsletter-form" style="display: flex; gap: 1rem; max-width: 400px; margin: 0 auto;">
+                        <input type="email" placeholder="Votre adresse email" style="flex: 1; padding: 1rem; border: none; border-radius: 0.5rem; font-size: 1rem;">
+                        <button type="submit" class="btn btn-white" style="padding: 1rem 1.5rem; background: white; color: var(--primary-color); border: none; border-radius: 0.5rem; font-weight: 600; cursor: pointer;">
+                            S'abonner
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Boutique</h3>
+                    <p class="footer-text">Des objets jolis & abordables pour ton quotidien d'étudiant.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Aide</h4>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="guides.html">Guides & Conseils</a></li>
+                        <li><a href="shipping.html">Livraison</a></li>
+                        <li><a href="returns.html">Retours</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="legal.html">Mentions légales</a></li>
+                        <li><a href="terms.html">CGV</a></li>
+                        <li><a href="privacy.html">Confidentialité</a></li>
+                        <li><a href="cookies.html">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Boutique. Tous droits réservés. Créé avec ❤️ à Bruxelles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Blog category filtering
+        document.querySelectorAll('.category-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Update active button
+                document.querySelectorAll('.category-btn').forEach(b => {
+                    b.classList.remove('active');
+                    b.style.background = 'transparent';
+                    b.style.color = 'var(--primary-color)';
+                });
+                
+                this.classList.add('active');
+                this.style.background = 'var(--primary-color)';
+                this.style.color = 'white';
+                
+                // Filter articles
+                const category = this.dataset.category;
+                const articles = document.querySelectorAll('.blog-card');
+                
+                articles.forEach(article => {
+                    if (category === 'all' || article.dataset.category === category) {
+                        article.style.display = 'block';
+                    } else {
+                        article.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Article hover effects
+        document.querySelectorAll('.blog-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

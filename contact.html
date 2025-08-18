@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="logo">Boutique</a>
+                    <nav class="nav-desktop">
+                        <a href="index.html" class="nav-link">Accueil</a>
+                        <a href="shop.html" class="nav-link">Boutique</a>
+                        <a href="about.html" class="nav-link">À propos</a>
+                        <a href="contact.html" class="nav-link active">Contact</a>
+                    </nav>
+                </div>
+                
+                <div class="header-right">
+                    <div class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="text" placeholder="Rechercher..." id="searchInput">
+                    </div>
+                    <button class="icon-btn" id="wishlistBtn">
+                        <i data-lucide="heart"></i>
+                    </button>
+                    <button class="icon-btn" id="userBtn">
+                        <i data-lucide="user"></i>
+                    </button>
+                    <button class="icon-btn cart-btn" id="cartBtn">
+                        <i data-lucide="shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="icon-btn mobile-menu" id="mobileMenuBtn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="page-title">Contactez-nous</h1>
+                    <p class="page-subtitle">Une question ? Une suggestion ? Nous sommes là pour vous aider !</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-layout">
+                    <!-- Contact Form -->
+                    <div class="contact-form-section">
+                        <h2 class="section-title">Envoyez-nous un message</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="firstName">Prénom *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Nom *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="subject">Sujet *</label>
+                                    <select id="subject" name="subject" required>
+                                        <option value="">Choisissez un sujet</option>
+                                        <option value="commande">Question sur une commande</option>
+                                        <option value="produit">Question sur un produit</option>
+                                        <option value="livraison">Livraison</option>
+                                        <option value="retour">Retour/Échange</option>
+                                        <option value="autre">Autre</option>
+                                    </select>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="message">Message *</label>
+                                    <textarea id="message" name="message" rows="6" required placeholder="Décrivez votre demande..."></textarea>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="contact-info-section">
+                        <h2 class="section-title">Autres moyens de contact</h2>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="method-content">
+                                    <h3>Email</h3>
+                                    <p>hello@boutique.be</p>
+                                    <span class="response-time">Réponse sous 24h</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i data-lucide="instagram"></i>
+                                </div>
+                                <div class="method-content">
+                                    <h3>Instagram</h3>
+                                    <p>@boutique.bruxelles</p>
+                                    <span class="response-time">Messages privés</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="method-content">
+                                    <h3>Localisation</h3>
+                                    <p>Bruxelles, Belgique</p>
+                                    <span class="response-time">Livraison locale disponible</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq-link">
+                            <h3>Questions fréquentes</h3>
+                            <p>Consultez notre FAQ pour des réponses rapides aux questions les plus courantes.</p>
+                            <a href="faq.html" class="btn btn-outline">Voir la FAQ</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hours Section -->
+        <section class="hours-section">
+            <div class="container">
+                <div class="hours-content">
+                    <h2 class="section-title">Horaires de réponse</h2>
+                    <div class="hours-grid">
+                        <div class="hours-item">
+                            <h3>Email</h3>
+                            <p>Lundi - Vendredi : 9h - 18h</p>
+                            <p>Weekend : 10h - 16h</p>
+                        </div>
+                        <div class="hours-item">
+                            <h3>Réseaux sociaux</h3>
+                            <p>Tous les jours : 9h - 21h</p>
+                            <p>Réponse rapide garantie</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Boutique</h3>
+                    <p class="footer-text">Des objets jolis & abordables pour ton quotidien d'étudiant.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Aide</h4>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Livraison</a></li>
+                        <li><a href="returns.html">Retours</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="legal.html">Mentions légales</a></li>
+                        <li><a href="terms.html">CGV</a></li>
+                        <li><a href="privacy.html">Confidentialité</a></li>
+                        <li><a href="cookies.html">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Boutique. Tous droits réservés. Créé avec ❤️ à Bruxelles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Mon panier</h3>
+            <button class="close-cart" id="closeCart">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="cart-content" id="cartContent">
+            <p class="empty-cart">Votre panier est vide</p>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total: <span id="cartTotal">0€</span></span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-full">Procéder au paiement</a>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

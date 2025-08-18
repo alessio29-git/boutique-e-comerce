@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produit - Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="logo">Boutique</a>
+                    <nav class="nav-desktop">
+                        <a href="index.html" class="nav-link">Accueil</a>
+                        <a href="shop.html" class="nav-link">Boutique</a>
+                        <a href="about.html" class="nav-link">À propos</a>
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </nav>
+                </div>
+                
+                <div class="header-right">
+                    <div class="search-box">
+                        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <input type="text" placeholder="Rechercher..." class="search-input">
+                    </div>
+                    
+                    <button class="icon-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                    
+                    <button class="icon-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </button>
+                    
+                    <button class="icon-btn cart-btn" onclick="toggleCart()">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <path d="m16 10a4 4 0 0 1-8 0"></path>
+                        </svg>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Accueil</a>
+                <span>/</span>
+                <a href="shop.html">Boutique</a>
+                <span>/</span>
+                <span id="productBreadcrumb">Produit</span>
+            </div>
+
+            <div class="product-layout">
+                <div class="product-images">
+                    <div class="main-image">
+                        <img id="mainProductImage" src="public/placeholder-xbeqo.png" alt="Product Image">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="public/placeholder-xbeqo.png" alt="Thumbnail 1" onclick="changeMainImage(this.src)">
+                        <img src="public/placeholder-xbeqo.png" alt="Thumbnail 2" onclick="changeMainImage(this.src)">
+                        <img src="public/placeholder-xbeqo.png" alt="Thumbnail 3" onclick="changeMainImage(this.src)">
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h1 id="productName" class="product-title">Carnet minimaliste</h1>
+                    <p id="productPrice" class="product-price">12€</p>
+                    
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label class="option-label">Couleur</label>
+                            <div class="color-options">
+                                <button class="color-option active" data-color="beige" style="background-color: #f5f5dc;"></button>
+                                <button class="color-option" data-color="terracotta" style="background-color: #e2725b;"></button>
+                                <button class="color-option" data-color="sage" style="background-color: #9caf88;"></button>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <label class="option-label">Quantité</label>
+                            <div class="quantity-selector">
+                                <button class="quantity-btn" onclick="changeQuantity(-1)">-</button>
+                                <span id="quantity" class="quantity-value">1</span>
+                                <button class="quantity-btn" onclick="changeQuantity(1)">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn btn-primary btn-lg" onclick="addToCart()">
+                            Ajouter au panier
+                        </button>
+                        <button class="btn btn-outline">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="product-features">
+                        <div class="feature">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            </svg>
+                            <span>Livraison gratuite dès 35€</span>
+                        </div>
+                        <div class="feature">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12l2 2 4-4"></path>
+                                <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"></path>
+                                <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"></path>
+                            </svg>
+                            <span>Retours gratuits sous 30 jours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Tabs -->
+            <div class="product-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="showTab('description')">Description</button>
+                    <button class="tab-btn" onclick="showTab('reviews')">Avis (3)</button>
+                    <button class="tab-btn" onclick="showTab('shipping')">Livraison</button>
+                </div>
+
+                <div class="tab-content">
+                    <div id="description" class="tab-panel active">
+                        <p>Ce carnet minimaliste est parfait pour tes notes quotidiennes, tes idées créatives ou tes listes de tâches. Fabriqué avec du papier de qualité et une couverture douce au toucher.</p>
+                        <ul>
+                            <li>Format A5 (14,8 x 21 cm)</li>
+                            <li>120 pages lignées</li>
+                            <li>Couverture souple</li>
+                            <li>Papier 80g/m²</li>
+                        </ul>
+                    </div>
+                    
+                    <div id="reviews" class="tab-panel">
+                        <div class="review">
+                            <div class="review-header">
+                                <span class="review-author">Marie</span>
+                                <div class="review-stars">★★★★★</div>
+                            </div>
+                            <p class="review-text">Parfait pour mes cours ! La qualité du papier est excellente.</p>
+                        </div>
+                        <div class="review">
+                            <div class="review-header">
+                                <span class="review-author">Lucas</span>
+                                <div class="review-stars">★★★★☆</div>
+                            </div>
+                            <p class="review-text">Très joli carnet, je recommande !</p>
+                        </div>
+                    </div>
+                    
+                    <div id="shipping" class="tab-panel">
+                        <h4>Options de livraison</h4>
+                        <ul>
+                            <li><strong>Standard (3-5 jours)</strong> - 4,90€ (Gratuit dès 35€)</li>
+                            <li><strong>Point Relais (2-4 jours)</strong> - 3,90€ (Gratuit dès 35€)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2 class="section-title">Produits similaires</h2>
+            <div class="products-grid">
+                <div class="product-card" onclick="viewProduct(2)">
+                    <div class="product-image">
+                        <div class="product-bg" style="background-image: url('public/placeholder-xbeqo.png')"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Bougie parfumée</h3>
+                        <p class="product-price">18€</p>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="viewProduct(3)">
+                    <div class="product-image">
+                        <div class="product-bg" style="background-image: url('public/placeholder-xbeqo.png')"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Tote bag canvas</h3>
+                        <p class="product-price">15€</p>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="viewProduct(4)">
+                    <div class="product-image">
+                        <div class="product-bg" style="background-image: url('public/placeholder-xbeqo.png')"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Plante déco</h3>
+                        <p class="product-price">22€</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Boutique</h3>
+                    <p class="footer-desc">Des objets jolis & abordables pour ton quotidien d'étudiant.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Aide</h4>
+                    <ul class="footer-links">
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#livraison">Livraison</a></li>
+                        <li><a href="#retours">Retours</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#mentions">Mentions légales</a></li>
+                        <li><a href="#cgv">CGV</a></li>
+                        <li><a href="#confidentialite">Confidentialité</a></li>
+                        <li><a href="#cookies">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Boutique. Tous droits réservés. Créé avec ❤️ à Bruxelles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

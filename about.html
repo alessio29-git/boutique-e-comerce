@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="logo">Boutique</a>
+                    <nav class="nav-desktop">
+                        <a href="index.html" class="nav-link">Accueil</a>
+                        <a href="shop.html" class="nav-link">Boutique</a>
+                        <a href="about.html" class="nav-link active">À propos</a>
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </nav>
+                </div>
+                
+                <div class="header-right">
+                    <div class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="text" placeholder="Rechercher..." id="searchInput">
+                    </div>
+                    <button class="icon-btn" id="wishlistBtn">
+                        <i data-lucide="heart"></i>
+                    </button>
+                    <button class="icon-btn" id="userBtn">
+                        <i data-lucide="user"></i>
+                    </button>
+                    <button class="icon-btn cart-btn" id="cartBtn">
+                        <i data-lucide="shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="icon-btn mobile-menu" id="mobileMenuBtn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="about-page">
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="page-title">Notre histoire</h1>
+                    <p class="page-subtitle">Découvre l'histoire derrière Boutique et notre passion pour le design accessible</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section class="story-section">
+            <div class="container">
+                <div class="story-content">
+                    <div class="story-text">
+                        <h2 class="section-title">Une étudiante, une passion</h2>
+                        <p>
+                            Tout a commencé dans ma petite chambre d'étudiante à Bruxelles. Passionnée de design et frustrée par les prix souvent prohibitifs des objets jolis, j'ai décidé de créer Boutique : un espace où style et accessibilité se rencontrent.
+                        </p>
+                        <p>
+                            En tant qu'étudiante, je comprends l'importance d'avoir un budget serré tout en voulant s'entourer de belles choses. C'est pourquoi chaque produit de notre sélection est choisi avec soin, en privilégiant la qualité et l'esthétique à des prix justes.
+                        </p>
+                        <p>
+                            Boutique, c'est plus qu'une simple boutique en ligne. C'est une communauté de jeunes qui croient que le beau ne doit pas être un luxe, mais un droit accessible à tous.
+                        </p>
+                    </div>
+                    <div class="story-image">
+                        <div class="image-placeholder" style="background-image: url('/minimalist-flatlay.png')"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section">
+            <div class="container">
+                <h2 class="section-title">Nos valeurs</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i data-lucide="heart"></i>
+                        </div>
+                        <h3>Passion du design</h3>
+                        <p>Chaque produit est sélectionné avec amour pour son esthétique et sa fonctionnalité.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i data-lucide="coins"></i>
+                        </div>
+                        <h3>Prix accessibles</h3>
+                        <p>Nous croyons que le beau design doit être accessible à tous, surtout aux étudiants.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i data-lucide="leaf"></i>
+                        </div>
+                        <h3>Slow design</h3>
+                        <p>Nous privilégions la qualité à la quantité, pour des objets durables et intemporels.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i data-lucide="users"></i>
+                        </div>
+                        <h3>Communauté</h3>
+                        <p>Nous créons une communauté de jeunes passionnés de design et de lifestyle.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section">
+            <div class="container">
+                <h2 class="section-title">L'équipe</h2>
+                <div class="team-content">
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <div class="photo-placeholder"></div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Emma</h3>
+                            <p class="member-role">Fondatrice & Curatrice</p>
+                            <p class="member-bio">
+                                Étudiante en design à Bruxelles, passionnée d'objets beaux et fonctionnels. 
+                                J'ai créé Boutique pour partager ma passion du design accessible avec d'autres étudiants.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Rejoins notre communauté</h2>
+                    <p>Découvre notre sélection d'objets lifestyle à petits prix</p>
+                    <a href="shop.html" class="btn btn-primary btn-lg">Découvrir la boutique</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Boutique</h3>
+                    <p class="footer-text">Des objets jolis & abordables pour ton quotidien d'étudiant.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Aide</h4>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Livraison</a></li>
+                        <li><a href="returns.html">Retours</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="legal.html">Mentions légales</a></li>
+                        <li><a href="terms.html">CGV</a></li>
+                        <li><a href="privacy.html">Confidentialité</a></li>
+                        <li><a href="cookies.html">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Boutique. Tous droits réservés. Créé avec ❤️ à Bruxelles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Mon panier</h3>
+            <button class="close-cart" id="closeCart">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="cart-content" id="cartContent">
+            <p class="empty-cart">Votre panier est vide</p>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total: <span id="cartTotal">0€</span></span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-full">Procéder au paiement</a>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commande - Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="logo">Boutique</a>
+                </div>
+                <div class="checkout-progress">
+                    <div class="progress-step active">
+                        <span class="step-number">1</span>
+                        <span class="step-label">Informations</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step">
+                        <span class="step-number">2</span>
+                        <span class="step-label">Paiement</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Confirmation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="checkout-main">
+        <div class="container">
+            <div class="checkout-layout">
+                <!-- Checkout Form -->
+                <div class="checkout-form">
+                    <form id="checkoutForm">
+                        <!-- Contact Information -->
+                        <section class="form-section">
+                            <h2 class="section-title">Informations de contact</h2>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Téléphone</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Shipping Information -->
+                        <section class="form-section">
+                            <h2 class="section-title">Adresse de livraison</h2>
+                            <div class="form-grid">
+                                <div class="form-group full-width">
+                                    <label for="firstName">Prénom *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="lastName">Nom *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="address">Adresse *</label>
+                                    <input type="text" id="address" name="address" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="city">Ville *</label>
+                                    <input type="text" id="city" name="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="postalCode">Code postal *</label>
+                                    <input type="text" id="postalCode" name="postalCode" required>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="country">Pays *</label>
+                                    <select id="country" name="country" required>
+                                        <option value="BE">Belgique</option>
+                                        <option value="FR">France</option>
+                                        <option value="NL">Pays-Bas</option>
+                                        <option value="DE">Allemagne</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Shipping Options -->
+                        <section class="form-section">
+                            <h2 class="section-title">Mode de livraison</h2>
+                            <div class="shipping-options">
+                                <label class="shipping-option">
+                                    <input type="radio" name="shipping" value="standard" checked>
+                                    <div class="option-content">
+                                        <div class="option-header">
+                                            <span class="option-title">Livraison standard</span>
+                                            <span class="option-price">Gratuite</span>
+                                        </div>
+                                        <p class="option-description">3-5 jours ouvrés</p>
+                                    </div>
+                                </label>
+                                
+                                <label class="shipping-option">
+                                    <input type="radio" name="shipping" value="express">
+                                    <div class="option-content">
+                                        <div class="option-header">
+                                            <span class="option-title">Livraison express</span>
+                                            <span class="option-price">5€</span>
+                                        </div>
+                                        <p class="option-description">1-2 jours ouvrés</p>
+                                    </div>
+                                </label>
+                                
+                                <label class="shipping-option">
+                                    <input type="radio" name="shipping" value="pickup">
+                                    <div class="option-content">
+                                        <div class="option-header">
+                                            <span class="option-title">Point relais</span>
+                                            <span class="option-price">2€</span>
+                                        </div>
+                                        <p class="option-description">2-4 jours ouvrés</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </section>
+
+                        <!-- Payment Methods -->
+                        <section class="form-section">
+                            <h2 class="section-title">Mode de paiement</h2>
+                            <div class="payment-options">
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="card" checked>
+                                    <div class="option-content">
+                                        <i data-lucide="credit-card"></i>
+                                        <span>Carte bancaire</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="bancontact">
+                                    <div class="option-content">
+                                        <i data-lucide="smartphone"></i>
+                                        <span>Bancontact</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="paypal">
+                                    <div class="option-content">
+                                        <i data-lucide="wallet"></i>
+                                        <span>PayPal</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </section>
+
+                        <!-- Card Details (shown when card is selected) -->
+                        <section class="form-section" id="cardDetails">
+                            <h3 class="subsection-title">Détails de la carte</h3>
+                            <div class="form-grid">
+                                <div class="form-group full-width">
+                                    <label for="cardNumber">Numéro de carte *</label>
+                                    <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456">
+                                </div>
+                                <div class="form-group">
+                                    <label for="expiryDate">Date d'expiration *</label>
+                                    <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/AA">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV *</label>
+                                    <input type="text" id="cvv" name="cvv" placeholder="123">
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="cardName">Nom sur la carte *</label>
+                                    <input type="text" id="cardName" name="cardName">
+                                </div>
+                            </div>
+                        </section>
+
+                        <div class="form-actions">
+                            <a href="index.html" class="btn btn-outline">Retour au panier</a>
+                            <button type="submit" class="btn btn-primary">Finaliser la commande</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <div class="summary-card">
+                        <h3 class="summary-title">Récapitulatif</h3>
+                        
+                        <div class="summary-items" id="summaryItems">
+                            <!-- Items will be loaded by JavaScript -->
+                        </div>
+                        
+                        <div class="summary-totals">
+                            <div class="total-line">
+                                <span>Sous-total</span>
+                                <span id="subtotal">0€</span>
+                            </div>
+                            <div class="total-line">
+                                <span>Livraison</span>
+                                <span id="shippingCost">Gratuite</span>
+                            </div>
+                            <div class="total-line total-final">
+                                <span>Total</span>
+                                <span id="finalTotal">0€</span>
+                            </div>
+                        </div>
+                        
+                        <div class="promo-code">
+                            <input type="text" placeholder="Code promo" id="promoCode">
+                            <button type="button" class="btn btn-outline btn-sm" id="applyPromo">Appliquer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Enhanced SEO meta tags with targeted keywords -->
+    <title>Boutique Étudiante Bruxelles | Accessoires, Déco, Papeterie & Lifestyle Abordables</title>
+    <meta name="description" content="Découvrez notre collection d'objets lifestyle abordables : accessoires tendance, décoration minimaliste, papeterie créative et objets du quotidien. Livraison gratuite dès 35€ en Belgique.">
+    <meta name="keywords" content="boutique étudiante, accessoires abordables, déco minimaliste, papeterie créative, objets lifestyle, Bruxelles, petits prix, livraison gratuite Belgique">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://votre-domaine.com/shop.html">
+    
+    <!-- Open Graph for social sharing -->
+    <meta property="og:title" content="Boutique Étudiante | Collection Lifestyle Abordable">
+    <meta property="og:description" content="Accessoires, déco, papeterie et objets lifestyle à petits prix. Parfait pour les étudiants à Bruxelles.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://votre-domaine.com/shop.html">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css">
+    
+    <!-- Added structured data for better SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Boutique Lifestyle Étudiante",
+        "description": "Collection complète d'objets lifestyle abordables pour étudiants : accessoires, décoration, papeterie et objets du quotidien.",
+        "url": "https://votre-domaine.com/shop.html",
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 24,
+            "itemListElement": [
+                {
+                    "@type": "Product",
+                    "name": "Accessoires Tendance",
+                    "category": "Accessoires",
+                    "offers": {
+                        "@type": "AggregateOffer",
+                        "lowPrice": "11",
+                        "highPrice": "25",
+                        "priceCurrency": "EUR"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="logo">Boutique</a>
+                    <nav class="nav-desktop">
+                        <a href="index.html" class="nav-link">Accueil</a>
+                        <a href="shop.html" class="nav-link active">Boutique</a>
+                        <a href="about.html" class="nav-link">À propos</a>
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </nav>
+                </div>
+                
+                <div class="header-right">
+                    <div class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="text" placeholder="Rechercher..." id="searchInput">
+                    </div>
+                    <button class="icon-btn" id="wishlistBtn">
+                        <i data-lucide="heart"></i>
+                    </button>
+                    <button class="icon-btn" id="userBtn">
+                        <i data-lucide="user"></i>
+                    </button>
+                    <button class="icon-btn cart-btn" id="cartBtn">
+                        <i data-lucide="shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="icon-btn mobile-menu" id="mobileMenuBtn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="shop-page" role="main">
+        <!-- Page Header -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <!-- SEO-optimized title and description -->
+                    <h1 class="page-title">Boutique Lifestyle Étudiante | Objets Jolis & Abordables</h1>
+                    <p class="page-subtitle">Découvre notre collection complète d'accessoires tendance, décoration minimaliste, papeterie créative et objets lifestyle à petits prix. Parfait pour égayer ton quotidien d'étudiant à Bruxelles et partout en Belgique.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Added SEO content section with targeted keywords -->
+        <section class="seo-content" style="background: var(--bg-secondary); padding: 2rem 0;">
+            <div class="container">
+                <div class="seo-text" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <h2 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--text-primary);">Pourquoi Choisir Notre Boutique Étudiante ?</h2>
+                    <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                        Notre <strong>boutique étudiante à Bruxelles</strong> propose une sélection soigneusement choisie d'<strong>objets lifestyle abordables</strong>. 
+                        Que tu cherches des <strong>accessoires tendance</strong>, de la <strong>décoration minimaliste</strong>, de la <strong>papeterie créative</strong> 
+                        ou des <strong>objets du quotidien design</strong>, tu trouveras ton bonheur à petits prix.
+                    </p>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">
+                        <strong>Livraison gratuite dès 35€</strong> partout en Belgique • <strong>Retours gratuits sous 30 jours</strong> • 
+                        <strong>Paiement sécurisé</strong> • <strong>Service client réactif</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters and Products -->
+        <section class="shop-content">
+            <div class="container">
+                <div class="shop-layout">
+                    <!-- Filters Sidebar -->
+                    <aside class="filters-sidebar" role="complementary">
+                        <div class="filters-header">
+                            <h3>Filtres</h3>
+                            <button class="clear-filters" id="clearFilters">Effacer</button>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <!-- Enhanced category descriptions with keywords -->
+                            <h4>Catégories Lifestyle</h4>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="accessoires">
+                                    <span>Accessoires Tendance</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="deco">
+                                    <span>Déco Minimaliste</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="papeterie">
+                                    <span>Papeterie Créative</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="lifestyle">
+                                    <span>Objets Lifestyle</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <h4>Prix Étudiants</h4>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="price" value="0-15">
+                                    <span>Moins de 15€ - Budget Serré</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="price" value="15-25">
+                                    <span>15€ - 25€ - Rapport Qualité/Prix</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="price" value="25-35">
+                                    <span>25€ - 35€ - Produits Premium</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="price" value="35+">
+                                    <span>Plus de 35€ - Livraison Gratuite</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Added popular searches section -->
+                        <div class="filter-group">
+                            <h4>Recherches Populaires</h4>
+                            <div class="popular-searches" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                <a href="?search=carnet" style="color: var(--primary-color); text-decoration: none; font-size: 0.875rem;">Carnets minimalistes</a>
+                                <a href="?search=bougie" style="color: var(--primary-color); text-decoration: none; font-size: 0.875rem;">Bougies parfumées</a>
+                                <a href="?search=tote+bag" style="color: var(--primary-color); text-decoration: none; font-size: 0.875rem;">Tote bags canvas</a>
+                                <a href="?search=plante" style="color: var(--primary-color); text-decoration: none; font-size: 0.875rem;">Plantes déco</a>
+                                <a href="?search=agenda" style="color: var(--primary-color); text-decoration: none; font-size: 0.875rem;">Agendas 2024</a>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Products Area -->
+                    <div class="products-area" role="main">
+                        <div class="products-header">
+                            <div class="results-info">
+                                <span id="resultsCount">24 produits lifestyle abordables</span>
+                            </div>
+                            <div class="sort-options">
+                                <select id="sortSelect" aria-label="Trier les produits">
+                                    <option value="newest">Plus récents</option>
+                                    <option value="price-low">Prix croissant</option>
+                                    <option value="price-high">Prix décroissant</option>
+                                    <option value="name">Nom A-Z</option>
+                                    <option value="popular">Plus populaires</option>
+                                </select>
+                                <div class="view-options">
+                                    <button class="view-btn active" data-view="grid" aria-label="Vue grille">
+                                        <i data-lucide="grid-3x3"></i>
+                                    </button>
+                                    <button class="view-btn" data-view="list" aria-label="Vue liste">
+                                        <i data-lucide="list"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="products-grid" id="productsGrid" role="list" aria-label="Liste des produits">
+                            <!-- Products will be loaded by JavaScript -->
+                        </div>
+
+                        <div class="pagination" id="pagination" role="navigation" aria-label="Navigation des pages">
+                            <button class="pagination-btn" disabled aria-label="Page précédente">
+                                <i data-lucide="chevron-left"></i>
+                            </button>
+                            <span class="pagination-info">Page 1 sur 3</span>
+                            <button class="pagination-btn" aria-label="Page suivante">
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Added category showcase section with internal links -->
+        <section class="category-showcase" style="padding: 4rem 0; background: var(--bg-primary);">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 3rem; font-size: 2rem;">Nos Catégories Phares</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div style="text-align: center; padding: 2rem; background: white; border-radius: 0.75rem; box-shadow: var(--shadow);">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Accessoires Tendance</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Bijoux minimalistes, sacs canvas, trousses créatives et accessoires mode à petits prix. 
+                            Parfait pour compléter ton style étudiant avec élégance.
+                        </p>
+                        <a href="?category=accessoires" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">
+                            Voir les accessoires →
+                        </a>
+                    </div>
+                    <div style="text-align: center; padding: 2rem; background: white; border-radius: 0.75rem; box-shadow: var(--shadow);">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Déco Minimaliste</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Bougies parfumées, plantes déco, coussins design et objets décoratifs pour créer 
+                            un espace cosy et inspirant dans ton logement étudiant.
+                        </p>
+                        <a href="?category=deco" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">
+                            Voir la déco →
+                        </a>
+                    </div>
+                    <div style="text-align: center; padding: 2rem; background: white; border-radius: 0.75rem; box-shadow: var(--shadow);">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Papeterie Créative</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Carnets minimalistes, agendas 2024, stylos design et fournitures créatives 
+                            pour organiser tes études avec style et efficacité.
+                        </p>
+                        <a href="?category=papeterie" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">
+                            Voir la papeterie →
+                        </a>
+                    </div>
+                    <div style="text-align: center; padding: 2rem; background: white; border-radius: 0.75rem; box-shadow: var(--shadow);">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Objets Lifestyle</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Mugs céramique, gourdes design, objets du quotidien pratiques et esthétiques 
+                            pour améliorer ton quotidien d'étudiant avec des produits de qualité.
+                        </p>
+                        <a href="?category=lifestyle" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">
+                            Voir le lifestyle →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Boutique</h3>
+                    <p class="footer-text">Des objets jolis & abordables pour ton quotidien d'étudiant.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Aide</h4>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Livraison</a></li>
+                        <li><a href="returns.html">Retours</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="legal.html">Mentions légales</a></li>
+                        <li><a href="terms.html">CGV</a></li>
+                        <li><a href="privacy.html">Confidentialité</a></li>
+                        <li><a href="cookies.html">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Boutique. Tous droits réservés. Créé avec ❤️ à Bruxelles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Mon panier</h3>
+            <button class="close-cart" id="closeCart">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="cart-content" id="cartContent">
+            <p class="empty-cart">Votre panier est vide</p>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total: <span id="cartTotal">0€</span></span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-full">Procéder au paiement</a>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="script.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>

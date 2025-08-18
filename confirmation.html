@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commande confirmée - Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="logo">Boutique</a>
+                </div>
+                <div class="checkout-progress">
+                    <div class="progress-step completed">
+                        <span class="step-number">✓</span>
+                        <span class="step-label">Informations</span>
+                    </div>
+                    <div class="progress-line completed"></div>
+                    <div class="progress-step completed">
+                        <span class="step-number">✓</span>
+                        <span class="step-label">Paiement</span>
+                    </div>
+                    <div class="progress-line completed"></div>
+                    <div class="progress-step active">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Confirmation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="confirmation-main">
+        <div class="container">
+            <div class="confirmation-content">
+                <div class="success-icon">
+                    <i data-lucide="check-circle"></i>
+                </div>
+                
+                <h1 class="confirmation-title">Commande confirmée !</h1>
+                <p class="confirmation-subtitle">
+                    Merci pour votre commande. Vous recevrez un email de confirmation sous peu.
+                </p>
+                
+                <div class="order-details">
+                    <div class="detail-card">
+                        <h3>Détails de la commande</h3>
+                        <div class="detail-row">
+                            <span>Numéro de commande</span>
+                            <span id="orderNumber">#BQ-2024-001</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>Date</span>
+                            <span id="orderDate"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span>Total</span>
+                            <span id="orderTotal">0€</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>Mode de paiement</span>
+                            <span id="paymentMethod">Carte bancaire</span>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <h3>Livraison</h3>
+                        <div class="detail-row">
+                            <span>Mode</span>
+                            <span id="shippingMethod">Livraison standard</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>Délai estimé</span>
+                            <span id="estimatedDelivery">3-5 jours ouvrés</span>
+                        </div>
+                        <div class="shipping-address" id="shippingAddress">
+                            <!-- Address will be loaded by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="confirmation-actions">
+                    <a href="index.html" class="btn btn-primary">Continuer mes achats</a>
+                    <button class="btn btn-outline" onclick="window.print()">Imprimer la confirmation</button>
+                </div>
+                
+                <div class="next-steps">
+                    <h3>Prochaines étapes</h3>
+                    <ul>
+                        <li>Vous recevrez un email de confirmation dans les prochaines minutes</li>
+                        <li>Votre commande sera préparée dans les 24h</li>
+                        <li>Vous recevrez un email avec le numéro de suivi dès l'expédition</li>
+                        <li>En cas de question, contactez-nous à hello@boutique.be</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="confirmation.js"></script>
+</body>
+</html>

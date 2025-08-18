@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Added SEO optimized title and meta description -->
+    <title>Boutique Étudiante Bruxelles | Objets Jolis & Abordables | Accessoires, Déco, Papeterie</title>
+    <meta name="description" content="Découvrez notre boutique étudiante à Bruxelles : accessoires tendance, déco minimaliste, papeterie créative et objets lifestyle à petits prix. Livraison gratuite dès 35€.">
+    <meta name="keywords" content="boutique étudiante, accessoires abordables, déco minimaliste, papeterie créative, objets lifestyle, Bruxelles, petits prix">
+    <meta name="author" content="Boutique">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Performance optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    <link rel="preload" href="public/minimalist-flatlay.webp" as="image" type="image/webp">
+    
+    <!-- Open Graph meta tags for social media -->
+    <meta property="og:title" content="Boutique Étudiante Bruxelles | Objets Jolis & Abordables">
+    <meta property="og:description" content="Découvrez notre sélection d'objets jolis et abordables : accessoires, déco, papeterie. Créée par une étudiante à Bruxelles.">
+    <meta property="og:image" content="https://votre-domaine.com/public/minimalist-flatlay.webp">
+    <meta property="og:url" content="https://votre-domaine.com">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    
+    <!-- Twitter Card meta tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Boutique Étudiante Bruxelles | Objets Jolis & Abordables">
+    <meta name="twitter:description" content="Découvrez notre sélection d'objets jolis et abordables créée par une étudiante à Bruxelles.">
+    <meta name="twitter:image" content="https://votre-domaine.com/public/minimalist-flatlay.webp">
+    
+    <!-- Canonical URL and favicon -->
+    <link rel="canonical" href="https://votre-domaine.com">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css">
+    
+    <!-- Added structured data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Boutique",
+        "description": "Boutique étudiante proposant des objets jolis et abordables : accessoires, déco, papeterie et lifestyle.",
+        "url": "https://votre-domaine.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bruxelles",
+            "addressCountry": "BE"
+        },
+        "priceRange": "€-€€",
+        "paymentAccepted": ["Cash", "Credit Card", "PayPal"],
+        "currenciesAccepted": "EUR"
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="logo">Boutique</a>
+                    <nav class="nav-desktop">
+                        <a href="index.html" class="nav-link active">Accueil</a>
+                        <a href="shop.html" class="nav-link">Boutique</a>
+                        <a href="about.html" class="nav-link">À propos</a>
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </nav>
+                </div>
+                
+                <div class="header-right">
+                    <div class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="text" placeholder="Rechercher..." id="searchInput">
+                    </div>
+                    <button class="icon-btn" id="wishlistBtn">
+                        <i data-lucide="heart"></i>
+                    </button>
+                    <button class="icon-btn" id="userBtn">
+                        <i data-lucide="user"></i>
+                    </button>
+                    <button class="icon-btn cart-btn" id="cartBtn">
+                        <i data-lucide="shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="icon-btn mobile-menu" id="mobileMenuBtn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main role="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 id="hero-title" class="hero-title">Objets Jolis & Abordables pour Étudiants à Bruxelles</h1>
+                    <p class="hero-subtitle">
+                        Découvre notre sélection créée par une étudiante : accessoires tendance, déco minimaliste, papeterie créative et objets lifestyle à petits prix.
+                    </p>
+                    <a href="shop.html" class="btn btn-primary btn-lg" aria-label="Découvrir tous nos produits dans la boutique">Découvrir la boutique</a>
+                </div>
+            </div>
+            <!-- Updated to use WebP format with fallback -->
+            <picture class="hero-bg" role="img" aria-label="Mise en scène minimaliste de nos produits">
+                <source srcset="public/minimalist-flatlay.webp" type="image/webp">
+                <source srcset="public/minimalist-flatlay.jpg" type="image/jpeg">
+                <div class="hero-bg-fallback" style="background-image: url('public/minimalist-flatlay.png')"></div>
+            </picture>
+        </section>
+
+        <!-- Promo Banner -->
+        <section class="promo-banner" aria-label="Offre promotionnelle">
+            <div class="container">
+                <p>🎉 Offre de rentrée : Livraison gratuite dès 35€ + 10% de réduction sur ta première commande</p>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories" aria-labelledby="categories-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="categories-title" class="section-title">Explore nos catégories</h2>
+                    <p class="section-subtitle">Trouve ton style parmi notre sélection soigneusement choisie</p>
+                </div>
+                
+                <div class="categories-grid" role="list">
+                    <article class="category-card" data-category="accessoires" role="listitem">
+                        <div class="category-image">
+                            <!-- Added lazy loading and WebP support -->
+                            <picture>
+                                <source data-srcset="images/accessoires.webp" type="image/webp">
+                                <source data-srcset="images/accessoires.jpg" type="image/jpeg">
+                                <div class="category-bg lazy-load" data-src="/placeholder-t99y2.png" role="img" aria-label="Accessoires tendance"></div>
+                            </picture>
+                        </div>
+                        <div class="category-content">
+                            <h3>Accessoires</h3>
+                            <p>Bijoux, sacs et accessoires tendance</p>
+                        </div>
+                    </article>
+                    
+                    <article class="category-card" data-category="deco" role="listitem">
+                        <div class="category-image">
+                            <picture>
+                                <source data-srcset="images/deco.webp" type="image/webp">
+                                <source data-srcset="images/deco.jpg" type="image/jpeg">
+                                <div class="category-bg lazy-load" data-src="/placeholder-t99y2.png" role="img" aria-label="Décoration minimaliste"></div>
+                            </picture>
+                        </div>
+                        <div class="category-content">
+                            <h3>Déco</h3>
+                            <p>Décoration minimaliste pour ton espace</p>
+                        </div>
+                    </article>
+                    
+                    <article class="category-card" data-category="papeterie" role="listitem">
+                        <div class="category-image">
+                            <picture>
+                                <source data-srcset="images/papeterie.webp" type="image/webp">
+                                <source data-srcset="images/papeterie.jpg" type="image/jpeg">
+                                <div class="category-bg lazy-load" data-src="/placeholder-t99y2.png" role="img" aria-label="Papeterie créative"></div>
+                            </picture>
+                        </div>
+                        <div class="category-content">
+                            <h3>Papeterie</h3>
+                            <p>Carnets, stylos et fournitures créatives</p>
+                        </div>
+                    </article>
+                    
+                    <article class="category-card" data-category="lifestyle" role="listitem">
+                        <div class="category-image">
+                            <picture>
+                                <source data-srcset="images/lifestyle.webp" type="image/webp">
+                                <source data-srcset="images/lifestyle.jpg" type="image/jpeg">
+                                <div class="category-bg lazy-load" data-src="/placeholder-t99y2.png" role="img" aria-label="Objets lifestyle"></div>
+                            </picture>
+                        </div>
+                        <div class="category-content">
+                            <h3>Lifestyle</h3>
+                            <p>Objets du quotidien design et pratiques</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Products Section -->
+        <section class="new-products" aria-labelledby="new-products-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="new-products-title" class="section-title">Nouveautés</h2>
+                    <p class="section-subtitle">Découvre nos derniers coups de cœur sélectionnés avec soin</p>
+                </div>
+                
+                <div class="products-grid" id="newProductsGrid" role="list" aria-label="Liste des nouveaux produits">
+                    <!-- Products will be loaded by JavaScript -->
+                </div>
+                
+                <div class="section-footer">
+                    <a href="shop.html" class="btn btn-outline" aria-label="Voir tous les produits de la boutique">Voir tous les produits</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-content">
+                    <h2 id="about-title" class="section-title">Notre histoire</h2>
+                    <p class="about-text">
+                        Boutique créée par une étudiante passionnée à Bruxelles, avec l'amour du design et la conviction que le beau peut être accessible. 
+                        Notre mission : te proposer des objets jolis, utiles et abordables pour égayer ton quotidien d'étudiant.
+                    </p>
+                    <div class="about-tagline">
+                        <span class="emoji" aria-hidden="true">💛</span>
+                        <span class="tagline-text">Slow design & petits prix</span>
+                        <span class="emoji" aria-hidden="true">💛</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2 id="newsletter-title" class="newsletter-title">Rejoins notre communauté</h2>
+                    <p class="newsletter-subtitle">
+                        Reçois -10% sur ta première commande et sois la première à découvrir nos nouveautés
+                    </p>
+                    
+                    <form class="newsletter-form" id="newsletterForm" aria-label="Inscription à la newsletter">
+                        <label for="newsletter-email" class="sr-only">Adresse email</label>
+                        <input type="email" id="newsletter-email" placeholder="Ton adresse email" class="newsletter-input" required aria-describedby="newsletter-help">
+                        <div id="newsletter-help" class="sr-only">Inscris-toi pour recevoir nos nouveautés et une réduction de 10%</div>
+                        <button type="submit" class="btn btn-white">S'inscrire 🎁</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Boutique</h3>
+                    <p class="footer-text">Des objets jolis & abordables pour ton quotidien d'étudiant.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Aide</h4>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Livraison</a></li>
+                        <li><a href="returns.html">Retours</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="legal.html">Mentions légales</a></li>
+                        <li><a href="terms.html">CGV</a></li>
+                        <li><a href="privacy.html">Confidentialité</a></li>
+                        <li><a href="cookies.html">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Boutique. Tous droits réservés. Créé avec ❤️ à Bruxelles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Mon panier</h3>
+            <button class="close-cart" id="closeCart">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="cart-content" id="cartContent">
+            <p class="empty-cart">Votre panier est vide</p>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total: <span id="cartTotal">0€</span></span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-full">Procéder au paiement</a>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Added performance monitoring and lazy loading scripts -->
+    <script>
+        // Performance monitoring
+        if ('performance' in window) {
+            window.addEventListener('load', function() {
+                setTimeout(function() {
+                    const perfData = performance.getEntriesByType('navigation')[0];
+                    console.log('Page load time:', perfData.loadEventEnd - perfData.loadEventStart, 'ms');
+                }, 0);
+            });
+        }
+        
+        // Critical path CSS loading
+        const loadCSS = function(href) {
+            const link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = href;
+            document.head.appendChild(link);
+        };
+        
+        // Load non-critical CSS asynchronously
+        if (window.matchMedia('(min-width: 768px)').matches) {
+            loadCSS('styles-desktop.css');
+        }
+    </script>
+    
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
